@@ -2,24 +2,42 @@
   "name": "seoul-subway-mcp-server",
   "version": "1.0.0",
   "description": "서울 지하철 실시간 도착 정보 MCP 서버",
-  "main": "web-server.js",
-  "type": "module",
+  "main": "app/page.tsx",
   "scripts": {
-    "start": "node web-server.js",
-    "dev": "node --watch web-server.js",
-    "web": "node web-server.js",
-    "web-dev": "node --watch web-server.js",
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
     "mcp": "node mcp-server.js",
-    "mcp-http": "node mcp-http-server.js",
-    "build": "echo 'Build completed'"
+    "mcp-http": "node mcp-http-server.js"
   },
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.18.1",
-    "node-fetch": "^3.3.2"
+    "@radix-ui/react-select": "^2.2.6",
+    "@radix-ui/react-slot": "^1.2.3",
+    "@radix-ui/react-switch": "^1.2.6",
+    "@types/react": "^19.1.13",
+    "@types/react-dom": "^19.1.9",
+    "class-variance-authority": "^0.7.1",
+    "clsx": "^2.1.1",
+    "eslint": "^9.36.0",
+    "eslint-config-next": "^15.5.4",
+    "lucide-react": "^0.544.0",
+    "next": "^15.5.4",
+    "node-fetch": "^3.3.2",
+    "react": "^19.1.1",
+    "react-dom": "^19.1.1",
+    "tailwind-merge": "^3.3.1",
+    "tailwindcss-animate": "^1.0.7"
   },
   "devDependencies": {
+    "@types/node": "^24.5.2",
+    "autoprefixer": "^10.4.21",
     "dotenv": "^16.3.1",
-    "express": "^4.18.2"
+    "express": "^4.18.2",
+    "postcss": "^8.5.6",
+    "tailwindcss": "^3.4.17",
+    "typescript": "^5.9.2"
   },
   "keywords": [
     "mcp",
